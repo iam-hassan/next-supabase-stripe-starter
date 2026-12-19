@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@KolbySisk](https://github.com/KolbySisk) in [KolbySisk/next-supabase-stripe-starter](https://github.com/KolbySisk/next-supabase-stripe-starter).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 <p align="center">
   <h1 align="center">next-supabase-stripe-starter</h1>
   <p align="center">
